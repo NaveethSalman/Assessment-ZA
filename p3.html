@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OKAZU Lovers Set - Abokichi</title>
+    <link rel="stylesheet" href="p3.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-bar-left">
+                <select class="currency-select">
+                    <option>USD</option>
+                </select>
+                <a href="#" class="location">📍 Stores</a>
+            </div>
+            <div class="top-bar-right">Login/ Register</div>
+        </div>
+    </div>
+    <header class="header">
+        <div class="container">
+            <a href="p1.html" class="logo">
+                <span class="logo-icon">◉</span>
+                <span class="logo-text">ABOKICHI</span>
+            </a>
+            <nav class="main-nav">
+                <a href="p2.html">Shop ▾</a>
+                <a href="#">Our story</a>
+                <a href="#">Recipes</a>
+                <a href="#">Contact</a>
+            </nav>
+            <div class="header-icons">
+                <span>🔍</span>
+                <span>♡</span>
+                <a href="#" class="cart-icon">
+                    🛒 <span class="cart-count" id="cartCount">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+    <main class="product-detail">
+        <div class="container">
+            <div class="product-wrapper">
+                <div class="product-images">
+                    <div class="main-image">
+                        <img src="assets/download.jpeg" alt="OKAZU Lovers Set" id="mainImg">
+                    </div>
+                    <div class="thumbnail-row">
+                        <img src="assets/download.jpeg" class="thumb active" onclick="changeImage(this)">
+                        <img src="assets/download.jpeg" class="thumb" onclick="changeImage(this)">
+                        <img src="assets/download.jpeg" class="thumb" onclick="changeImage(this)">
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h1>OKAZU Lovers Set (230ml/12 jars)</h1>
+                    <div class="price">
+                        <span class="current">$135.00</span>
+                        <span class="original">$167.88</span>
+                    </div>
+                    <div class="rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="reviews">32 Reviews</span>
+                    </div>
+                    <p class="description">
+                        Your new cooking BFF! You can add this to virtually everything. 
+                        Try it on rice, on meat or tofu, in your burger, ramen and pretty much anything.
+                    </p>
+                    <div class="buttons">
+                        <button class="btn-cart" id="addToCartBtn">ADD TO CART</button>
+                        <button class="btn-buy" id="buyNowBtn">Buy Now</button>
+                    </div>
+                    <div class="wishlist">♡ WISHLIST</div>
+                    <div class="share">
+                        SHARE: <span>f</span> <span>t</span> <span>p</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <section class="tabs-section">
+        <div class="container">
+            <div class="tabs">
+                <button class="tab active" onclick="showTab('desc')">DESCRIPTION</button>
+                <button class="tab" onclick="showTab('reviews')">REVIEWS</button>
+                <button class="tab" onclick="showTab('videos')">VIDEOS</button>
+                <button class="tab" onclick="showTab('comments')">COMMENTS</button>
+            </div>
+            <div class="tab-content" id="desc">
+                <p>Your new cooking BFF! You can add this to virtually everything. Try it on rice, on meat or tofu, in your burger, ramen and pretty much anything. These award winning products will have your taste buds lingering for more...and potentially create an addiction.</p>
+                <p>Chili OKAZU is an umami-rich chili, miso, and sesame oil based condiment often eaten with rice in Japan, which can also be used to top chicken, burgers, fish, eggs, potatoes, and more.</p>
+                <p><strong>HEAT LEVEL:</strong> MILD-MEDIUM</p>
+                <p><strong>INGREDIENTS:</strong> SUNFLOWER OIL, SESAME OIL, GARLIC, MISO PASTE (ORGANIC SOYBEANS, RICE, SALT), TAMARI SOY SAUCE, SUGAR, CHILI POWDER, WHITE SESAME SEEDS</p>
+                <p>PRODUCT SEPARATION IS NORMAL. REFRIGERATE AFTER OPENING</p>
+            </div>
+            <div class="tab-content" id="reviews" style="display:none;">
+                <p>No reviews yet.</p>
+            </div>
+            <div class="tab-content" id="videos" style="display:none;">
+                <p>No videos available.</p>
+            </div>
+            <div class="tab-content" id="comments" style="display:none;">
+                <p>No comments yet.</p>
+            </div>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-links">
+                    <div class="footer-col">
+                        <a href="#">About us</a>
+                        <a href="#">Contact us</a>
+                        <a href="#">Customer Service</a>
+                        <a href="#">FAQs</a>
+                        <a href="#">Sitemap</a>
+                    </div>
+                    <div class="footer-col">
+                        <a href="#">Terms of Service</a>
+                        <a href="#">Refund policy</a>
+                        <a href="#">Press</a>
+                    </div>
+                </div>
+                <div class="footer-payment">
+                    <span class="pay-icon">VISA</span>
+                    <span class="pay-icon">MC</span>
+                    <span class="pay-icon">AMEX</span>
+                    <span class="pay-icon">Pay</span>
+                </div>
+            </div>
+        </div>
+        <div class="footer-social">
+            <div class="footer-icon">
+                <a href="#">fb</a>
+                <a href="#">te</a>
+                <a href="#">inst</a>
+                <a href="#">yt</a>
+                <a href="#">pint</a>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 Abokichi.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        let cartCount = sessionStorage.getItem('cartCount') || 0;
+        document.getElementById('cartCount').textContent = cartCount;
+        document.getElementById('addToCartBtn').onclick = function() {
+            cartCount++;  
+            sessionStorage.setItem('cartCount', cartCount); 
+            document.getElementById('cartCount').textContent = cartCount;  
+            alert('Added to cart! Total: ' + cartCount);
+        };
+
+        document.getElementById('buyNowBtn').onclick = function() {
+        window.location.href = 'p4.html';  
+        };
+        function changeImage(thumb) {
+            let bigImage = thumb.src.replace('80x80', '400x400');
+            document.getElementById('mainImg').src = bigImage;
+            document.querySelectorAll('.thumb').forEach(function(img) {
+                img.classList.remove('active');
+            });
+    
+            thumb.classList.add('active');
+        }
+        function showTab(tabId) {
+            document.querySelectorAll('.tab-content').forEach(function(content) {
+            content.style.display = 'none';
+        });
+            document.querySelectorAll('.tab').forEach(function(tab) {
+            tab.classList.remove('active');
+        });
+        document.getElementById(tabId).style.display = 'block';
+        event.target.classList.add('active');
+}
+    </script>
+</body>
+</html>

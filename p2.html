@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - Abokichi</title>
+    <link rel="stylesheet" href="p2.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="top-bar">
+        <div class="container top-bar-content">
+            <div class="top-bar-left">
+                <select class="currency-select">
+                    <option value="USD">USD</option>
+                    <option value="INR">INR</option>
+                </select>
+                <a href="#" class="location">📍 Stores</a>
+            </div>
+            <div class="top-bar-right">Login/ Register</div>
+        </div>
+    </div>
+    <header class="header">
+        <div class="container header-content">
+            <a href="p1.html" class="logo">
+                <span class="logo-icon">◉</span>
+                <span class="logo-text">ABOKICHI</span>
+            </a>
+            <nav class="main-nav">
+                <a href="p2.html" class="nav-link active">Shop ▾</a>
+                <a href="#" class="nav-link">Our story</a>
+                <a href="#" class="nav-link">Recipes</a>
+                <a href="#" class="nav-link">Contact</a>
+            </nav>
+            <div class="header-icons">
+                <button class="icon-btn">🔍</button>
+                <button class="icon-btn">♡</button>
+                <a href="#" class="icon-btn cart-btn">
+                    🛒 <span class="cart-count" id="cartCount">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+    <section class="products-hero">
+        <h1>PRODUCTS</h1>
+    </section>
+    <main class="products-page">
+        <div class="container">
+            <div class="page-title">
+                <span class="title-bar"></span>
+                <h2>Products (<span id="productCount">8</span>)</h2>
+            </div>
+            <div class="filter-sort-bar">
+                <div class="filter-left">
+                    <button class="filter-btn" id="filterBtn">☰ Filter</button>
+                    <div class="view-toggle">
+                        <button class="view-btn active" title="Grid View">▦</button>
+                        <button class="view-btn" title="List View">☰</button>
+                    </div>
+                </div>
+                <div class="sort-wrapper">
+                    <label>Sort By:</label>
+                    <select id="sortSelect" class="sort-select">
+                        <option value="default">Alphabetically, A-Z</option>
+                        <option value="name-desc">Alphabetically, Z-A</option>
+                        <option value="price-low">Price, low to high</option>
+                        <option value="price-high">Price, high to low</option>
+                        <option value="rating">Best Rating</option>
+                    </select>
+                </div>
+            </div>
+            <div class="filter-panel" id="filterPanel">
+                <div class="filter-column">
+                    <h4 class="filter-heading"><span class="heading-bar"></span>Categories</h4>
+                    <label class="filter-checkbox"><input type="checkbox" name="category" value="chili-oil"> Chili oil/Okazu</label>
+                    <label class="filter-checkbox"><input type="checkbox" name="category" value="miso-soup"> Miso Soup</label>
+                    <label class="filter-checkbox"><input type="checkbox" name="category" value="matcha"> Instant Matcha</label>
+                    <label class="filter-checkbox"><input type="checkbox" name="category" value="coffee"> Coffee</label>
+                    <label class="filter-checkbox"><input type="checkbox" name="category" value="coming-soon"> Coming Soon</label>
+                </div>
+                <div class="filter-column">
+                    <h4 class="filter-heading"><span class="heading-bar"></span>Type</h4>
+                    <label class="filter-checkbox"><input type="checkbox" name="type" value="single"> Single Pack</label>
+                    <label class="filter-checkbox"><input type="checkbox" name="type" value="multi"> Multi Set</label>
+                </div>
+                <div class="filter-column">
+                    <h4 class="filter-heading"><span class="heading-bar"></span>Rating</h4>
+                    <label class="filter-checkbox"><input type="checkbox" name="rating" value="5"> <span class="stars-orange">★★★★★</span> 5 Stars</label>
+                    <label class="filter-checkbox"><input type="checkbox" name="rating" value="4"> <span class="stars-orange">★★★★☆</span> 4 & above</label>
+                    <label class="filter-checkbox"><input type="checkbox" name="rating" value="3"> <span class="stars-orange">★★★☆☆</span> 3 & above</label>
+                </div>
+            </div>
+
+            <div class="product-grid" id="productGrid">
+                <a href="p3.html">
+                    <div class="product-card" data-category="chili-oil" data-type="multi" data-price="135" data-rating="4.5" data-name="OKAZU Lovers Set">
+                        <div class="product-image">
+                            <img src="assets/download.jpeg" alt="OKAZU Lovers Set">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">OKAZU Lovers Set (230ml/12 jars)</h3>
+                            <div class="product-price">
+                                <span class="current-price">$135.00</span>
+                                <span class="original-price">$167.88</span>
+                            </div>
+                            <div class="product-rating">
+                                <span class="stars">★★★★☆</span>
+                                <span class="review-count">32 Reviews</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+                <a href="p3.html">
+                    <div class="product-card" data-category="chili-oil" data-type="single" data-price="13.99" data-rating="4.8" data-name="OKAZU CHILI MISO">
+                        <div class="product-image">
+                            <img src="assets/download (3).jpeg" alt="OKAZU Chili Miso">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">OKAZU - CHILI MISO - Japanese miso chili oil condiment (230ml)</h3>
+                            <div class="product-price">
+                                <span class="current-price">$13.99</span>
+                            </div>
+                            <div class="product-rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="review-count">24 Reviews</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+                <a href="p3.html">
+                    <div class="product-card" data-category="miso-soup" data-type="multi" data-price="19.99" data-rating="4.7" data-name="Instant Miso Soup Tasting Set">
+                        <div class="product-image">
+                            <img src="assets/download (2).jpeg" alt="Miso Soup Set">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">Instant Miso Soup Tasting Set</h3>
+                            <div class="product-price">
+                                <span class="current-price">$19.99</span>
+                                <span class="original-price">$24.00</span>
+                            </div>
+                            <div class="product-rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="review-count">24 Reviews</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+                <a href="p3.html">
+                    <div class="product-card" data-category="matcha" data-type="single" data-price="34" data-rating="5" data-name="ABO Matcha">
+                        <div class="product-image">
+                            <img src="assets/download (1).jpeg" alt="ABO Matcha">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">ABO Matcha: Uji matcha, Organic, Ceremonial grade</h3>
+                            <div class="product-price">
+                                <span class="current-price">$34.00</span>
+                            </div>
+                            <div class="product-rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="review-count">24 Reviews</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+                <a href="p3.html">
+                    <div class="product-card" data-category="chili-oil" data-type="single" data-price="14.99" data-rating="4.3" data-name="OKAZU Spicy">
+                        <div class="product-image">
+                            <img src="assets/download.jpeg" alt="OKAZU Spicy">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">OKAZU Spicy Chili Miso (230ml)</h3>
+                            <div class="product-price">
+                                <span class="current-price">$14.99</span>
+                                <span class="original-price">$17.99</span>
+                            </div>
+                            <div class="product-rating">
+                                <span class="stars">★★★★☆</span>
+                                <span class="review-count">18 Reviews</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+                <a href="p3.html">
+                    <div class="product-card" data-category="miso-soup" data-type="multi" data-price="28.99" data-rating="4.6" data-name="Miso Soup Variety Box">
+                        <div class="product-image">
+                            <img src="assets/download (3).jpeg" alt="Miso Soup Box">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">Miso Soup Variety Box (24 packets)</h3>
+                            <div class="product-price">
+                                <span class="current-price">$28.99</span>
+                                <span class="original-price">$35.00</span>
+                            </div>
+                            <div class="product-rating">
+                                <span class="stars">★★★★★</span>
+                                <span class="review-count">42 Reviews</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+                <a href="p3.html">
+                    <div class="product-card" data-category="miso-soup" data-type="single" data-price="12.99" data-rating="4.4" data-name="Organic White Miso">
+                        <div class="product-image">
+                            <img src="assets/download (2).jpeg" alt="White Miso">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">Organic White Miso Paste</h3>
+                            <div class="product-price">
+                                <span class="current-price">$12.99</span>
+                                <span class="original-price">$15.99</span>
+                            </div>
+                            <div class="product-rating">
+                                <span class="stars">★★★★☆</span>
+                                <span class="review-count">36 Reviews</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+                <a href="p3.html">
+                    <div class="product-card" data-category="matcha" data-type="multi" data-price="22.99" data-rating="4.2" data-name="Matcha Latte Mix">
+                        <div class="product-image">
+                            <img src="assets/download (1).jpeg" alt="Matcha Latte">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">Matcha Latte Mix (10 sachets)</h3>
+                            <div class="product-price">
+                                <span class="current-price">$22.99</span>
+                                <span class="original-price">$27.99</span>
+                            </div>
+                            <div class="product-rating">
+                                <span class="stars">★★★★☆</span>
+                                <span class="review-count">15 Reviews</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="no-results" id="noResults" style="display: none;">
+                <p>No products match your filters.</p>
+                <button onclick="clearAllFilters()" class="btn btn-primary">Clear Filters</button>
+            </div>
+        </div>
+    </main>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-links">
+                    <div class="footer-col">
+                        <a href="#">About us</a>
+                        <a href="#">Contact us</a>
+                        <a href="#">Customer Service</a>
+                        <a href="#">FAQs</a>
+                        <a href="#">Sitemap</a>
+                    </div>
+                    <div class="footer-col">
+                        <a href="#">Terms of Service</a>
+                        <a href="#">Refund policy</a>
+                        <a href="#">Press</a>
+                    </div>
+                </div>
+                <div class="footer-payment">
+                    <span class="pay-icon">VISA</span>
+                    <span class="pay-icon">MC</span>
+                    <span class="pay-icon">AMEX</span>
+                    <span class="pay-icon">Pay</span>
+                </div>
+            </div>
+        </div>
+        <div class="footer-social">
+            <div class="footer-icon">
+                <a href="#">fb</a>
+                <a href="#">te</a>
+                <a href="#">inst</a>
+                <a href="#">yt</a>
+                <a href="#">pint</a>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 Abokichi.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="p2m.js"></script>
+</body>
+</html>
